@@ -1,7 +1,9 @@
-lv1.cactussstp.com:3129:uncpjndo:w77Ebc0h2A
-lv1.cactussstp.com:8080:yefprelf:dr2gsmab
-lv1.cactussstp.com:8080:hughmuir2:lisamarie11
-lv1.cactussstp.com:3129:yefprelf:dr2gsmab
-lv1.cactussstp.com:8080:bvmbsmie:shibby2511
-lv1.cactussstp.com:81:uncpjndo:w77Ebc0h2A
-lv1.cactussstp.com:3129:hughmuir2:lisamarie11
+schro.quantumproxies.net:1111:Quantum-e6w04oec:6etOvL3HUHJcF52wiaGg_country-US_session-628758_lifetime-60
+schro.quantumproxies.net:1111:Quantum-e6w04oec:6etOvL3HUHJcF52wiaGg_country-US_session-618412_lifetime-60
+schro.quantumproxies.net:1111:Quantum-e6w04oec:6etOvL3HUHJcF52wiaGg_country-US_session-555867_lifetime-60
+schro.quantumproxies.net:1111:Quantum-e6w04oec:6etOvL3HUHJcF52wiaGg_continent-europe_session-756349_lifetime-60
+schro.quantumproxies.net:1111:Quantum-e6w04oec:6etOvL3HUHJcF52wiaGg_continent-europe_session-798853_lifetime-60
+schro.quantumproxies.net:1111:Quantum-e6w04oec:6etOvL3HUHJcF52wiaGg_continent-europe_session-202891_lifetime-60
+schro.quantumproxies.net:1111:Quantum-e6w04oec:6etOvL3HUHJcF52wiaGg_country-US
+schro.quantumproxies.net:1111:Quantum-e6w04oec:6etOvL3HUHJcF52wiaGg_country-US
+schro.quantumproxies.net:1111:Quantum-e6w04oec:6etOvL3HUHJcF52wiaGg_country-US
